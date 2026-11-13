@@ -2,7 +2,7 @@
   "name": "deployagram-nodejs-emailer-nodetest-proxy-demo",
   "version": "0.0.1",
   "private": true,
-  "description": "A minimal Node.js/TypeScript HTTP service (the Emailer) with service tests, ported from deployagram-java-emailer-demo. Service tests use the built-in node:test runner.",
+  "description": "A minimal Node.js/TypeScript HTTP service (the Emailer) with service tests, ported from deployagram-java-emailer-demo. Service tests use the built-in node:test runner, and the Deployagram HTTP Proxy.",
   "license": "Unlicense",
   "type": "module",
   "engines": {
@@ -15,6 +15,8 @@
     "test": "node --env-file-if-exists=.env --import tsx --test --test-concurrency=1 'test/**/*.test.ts'"
   },
   "devDependencies": {
+    "@deployagram/core": "^1.0.0",
+    "@deployagram/environment": "^1.0.0",
     "@types/node": "^22.20.5",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2"
